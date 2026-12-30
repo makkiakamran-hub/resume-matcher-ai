@@ -10,4 +10,4 @@ print("Matched:", m)
 score = len(m) * 100 / len(j)
 print("score:", score)
 missing= j-r 
-print("missing")
+print("Missing", missing)
